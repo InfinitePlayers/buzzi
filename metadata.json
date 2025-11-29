@@ -1,0 +1,5 @@
+{
+  "name": "QuizBuzz AI",
+  "description": "A real-time multiplayer virtual buzzer system for online quizzes. Features a host dashboard with AI-powered question generation and participant buzzer apps that work remotely.",
+  "requestFramePermissions": []
+}
